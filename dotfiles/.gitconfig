@@ -1,0 +1,24 @@
+# Git 通用配置（公开托管，不含个人隐私）
+# 个人身份（user.name / user.email）由 scripts/03-dotfiles.sh 交互录入到 ~/.gitconfig.local
+
+[core]
+	excludesfile = ~/.gitignore_global
+	quotepath = false
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = false
+
+[difftool "sourcetree"]
+	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
+	path =
+
+[mergetool "sourcetree"]
+	cmd = /Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
+	trustExitCode = true
+
+# 本机私有配置（user.name / user.email / 公司差异化配置，不入 Git）
+[include]
+	path = ~/.gitconfig.local

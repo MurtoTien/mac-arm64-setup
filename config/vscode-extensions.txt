@@ -1,0 +1,10 @@
+# VS Code 扩展清单（每行一个扩展 ID，# 开头为注释）
+
+# 中文界面
+ms-ceintl.vscode-language-pack-zh-hans
+
+# Python 开发套件
+ms-python.python
+ms-python.vscode-pylance
+ms-python.debugpy
+ms-python.vscode-python-envs
